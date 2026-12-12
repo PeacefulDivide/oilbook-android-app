@@ -110,20 +110,16 @@ Oilbook is a native Android app written in Kotlin. The source code is not publis
 
 ---
 
-## Distribution & Licensing
-
-Oilbook is published as a managed application via **AltTab Technologies LLC** on **Google Play**, using **Google Play Billing** for license validation, with monthly, yearly, and one-time lifetime Pro options.
-
----
-
 ## Get Oilbook
 
-* **[Get Oilbook on Google Play](https://play.google.com/store/apps/details?id=com.alttabtechnologies.garagelog&pcampaignid=web_share)** *(Official Release)*
+* **[Get Oilbook on Google Play](https://play.google.com/store/apps/details?id=com.alttabtechnologies.garagelog)**
 * Website: [alttabtech.com/oilbook](https://alttabtech.com/oilbook)
 * Support: [support@alttabtech.com](mailto:support@alttabtech.com)
 
+Oilbook is published by **AltTab Technologies LLC** on Google Play, with Pro licensing through **Google Play Billing**.
+
 ---
 
-*Google Play and the Google Play logo are trademarks of Google LLC. Oilbook is not affiliated with or endorsed by Google.*
-
 *Developed by [AltTab Technologies LLC](https://alttabtech.com)*
+
+*Google Play and the Google Play logo are trademarks of Google LLC. Oilbook is not affiliated with or endorsed by Google.*
